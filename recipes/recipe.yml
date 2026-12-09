@@ -27,5 +27,3 @@ modules:
     system:
       enabled:
         - iptsd.service
-
-  - type: signing
