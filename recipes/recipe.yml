@@ -1,3 +1,5 @@
+---
+# yaml-language-server: $schema=https://blue-build.org
 name: bazzite-gnome-surface
 description: Bazzite GNOME with linux-surface kernel and touchscreen support
 base-image: ghcr.io/ublue-os/bazzite-gnome
@@ -6,7 +8,7 @@ image-version: latest
 modules:
   - type: rpm-ostree
     repos:
-      - https://surfacelinux.com
+      - https://pkg.surfacelinux.com/fedora/linux-surface.repo
     remove:
       - kernel
       - kernel-core
@@ -27,4 +29,3 @@ modules:
         - iptsd.service
 
   - type: signing
-
